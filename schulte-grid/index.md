@@ -1,3 +1,6 @@
+---
+description: "Privacy Policy for the Schulte Grid (舒尔特方格) app: local training data, optional iCloud sync, and ads."
+---
 # 隐私政策 / Privacy Policy
 
 **舒尔特方格 · Schulte Grid**

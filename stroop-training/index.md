@@ -1,3 +1,6 @@
+---
+description: "Privacy Policy for the Stroop Training (斯特鲁普训练) app."
+---
 # 隐私政策 / Privacy Policy
 
 **Stroop Training**

@@ -1,3 +1,6 @@
+---
+description: "Privacy Policy for the Dorsal Fin (背鳍记账) app."
+---
 # 隐私政策 / Privacy Policy
 
 **Dorsal Fin · 背鳍记账**
